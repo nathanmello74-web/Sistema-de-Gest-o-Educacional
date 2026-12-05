@@ -57,6 +57,13 @@ public class Turma {
 
    }
 
+  public void registrarAvaliacao(Aluno aluno, Avaliacao avaliacao) {
+       if (listaAlunos.contains(aluno)) {
+           aluno.adicionarAvaliacao(avaliacao);
+       }else{
+           System.out.println("não encontrado!");
+       }
+  }
 }
 /*Criar a classe Turma com atributos codigo, professor, curso, listaAlunos.
 Implementar métodos para adicionar/remover alunos.
