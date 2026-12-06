@@ -34,5 +34,11 @@ public class Curso {
     }
 
 
+
+  public void detalharCurso(){
+      System.out.println("Curso: " + this.nome);
+      System.out.println("codigo: " + this.codigo);
+      System.out.println("cargaHoraria: " + this.cargaHoraria);  // método de exibir conectado com as sub classes
+  }
 }
 /*Curso (nome, código, cargaHoraria).*/
