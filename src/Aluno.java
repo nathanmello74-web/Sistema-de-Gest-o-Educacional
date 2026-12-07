@@ -1,25 +1,16 @@
 import java.util.ArrayList;
 import java.util.List;
 
-public class Aluno {
-  private String nome;
+public class Aluno extends Usuario {
   private String matricula;
   private String curso;
   private List<Avaliacao>  avaliacoes = new ArrayList<Avaliacao>();
-    public Aluno(String nome, String matricula, String curso) {
-        this.nome = nome;
+    public Aluno( String matricula, String curso, String nome, String senha) {
+        super(nome,senha);
         this.matricula = matricula;
         this.curso = curso;
     }
-
-    public String getNome() {
-        return nome;
-    }
-
-    public void setNome(String nome) {
-        this.nome = nome;
-    }
-
+    
     public String getMatricula() {
         return matricula;
     }
@@ -41,7 +32,7 @@ public class Aluno {
     }
 
     public void adicionarAvaliacao(Avaliacao avaliacao){
-       if (avaliacoes == null) {
+       if (avaliacao == null) {
            avaliacoes.add(avaliacao);
        }
   }

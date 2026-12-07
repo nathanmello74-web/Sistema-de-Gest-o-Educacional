@@ -1,20 +1,11 @@
-public class Professor {
-    private String nome;
+public class Professor extends Usuario{
     private String especialidade;
     private String registro;
 
-    public Professor(String nome, String especialidade, String registro) {
-        this.nome = nome;
+    public Professor( String nome ,String senha , String especialidade, String registro) {
+        super(nome , senha );
         this.especialidade = especialidade;
         this.registro = registro;
-    }
-
-    public String getNome() {
-        return nome;
-    }
-
-    public void setNome(String nome) {
-        this.nome = nome;
     }
 
     public String getEspecialidade() {
