@@ -24,7 +24,10 @@ public class Professor extends Usuario{
         this.registro = registro;
     }
 
-
+    public void gerarRelatorio() {
+        System.out.println("=== RELATÓRIO DO PROFESSOR ===");
+        System.out.println("Nome: " + getNome() + " | Especialidade: " + especialidade + " | Registro: " + registro);
+    }
 
 }
 /*Professor (nome, especialidade, registro).*/

@@ -37,6 +37,20 @@ public class Aluno extends Usuario {
        }
   }
 
+    public void gerarRelatorio() {
+        System.out.println("=== RELATÓRIO DO ALUNO ===");
+        System.out.println("Nome: " + getNome() + " | Matrícula: " + matricula + " | Curso: " + curso);
+        if (avaliacoes.isEmpty()) {
+            System.out.println("Nenhuma avaliação registrada.");
+        } else {
+            double soma = 0;
+            for (Avaliacao a : avaliacoes) {
+                System.out.println(" - " + a.getDescricao() + ": " + a.getNota());
+                soma += a.getNota();
+            }
+            System.out.printf("Média Geral: %.2f%n", (soma / avaliacoes.size()));
+        }
+    }
 }
 
 

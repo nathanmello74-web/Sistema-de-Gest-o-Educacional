@@ -40,5 +40,11 @@ public class Curso {
       System.out.println("codigo: " + this.codigo);
       System.out.println("cargaHoraria: " + this.cargaHoraria);  // método de exibir conectado com as sub classes
   }
+
+    public void gerarRelatorio() {
+        detalharCurso();
+    }
+
 }
+
 /*Curso (nome, código, cargaHoraria).*/
